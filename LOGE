@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Beveiligingsloge</title>
+    <style>
+        body {
+            background-color: #1f2a36;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: white;
+        }
+        h1 {
+            margin-top: 40px;
+        }
+        .knop {
+            display: inline-block;
+            margin: 40px;
+            padding: 40px 80px;
+            font-size: 28px;
+            background-color: #2e8b57;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+        }
+        .knop:hover {
+            background-color: #3cb371;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Beveiligingsloge Ziekenhuis</h1>
+
+<a class="knop" href="file:///C:/Beveiliging/Dienstrapporten/" target="_blank">
+    📝 Dienstrapport openen
+</a>
+
+</body>
+</html>
